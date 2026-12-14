@@ -12,6 +12,12 @@
   <a href="LICENSE"><img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
 </p>
 
+## Preview
+
+<p align="center">
+  <img src="assets/screenshot.png" alt="Volume Step preferences in GNOME Shell" width="480">
+</p>
+
 ## Compatibility
 
 - GNOME Shell 46 (Ubuntu 24.04).
