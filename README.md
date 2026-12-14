@@ -38,6 +38,16 @@ gnome-extensions disable volume-step@danielvedovato.it
 gnome-extensions uninstall volume-step@danielvedovato.it
 ```
 
+## Testing
+
+Run the test suite on GNOME 46 with GJS, GTK4, libadwaita, Xvfb, D-Bus and the native media-keys GSettings schema available:
+
+```sh
+./tests/run.sh
+```
+
+The tests use real Gio.Settings and GTK widgets with an in-memory settings backend and an isolated X server. Only the GNOME extension host classes are substituted. The actual GNOME Shell lifecycle and media keys must also be validated in a live session.
+
 ## Contributing
 
 Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages. Keep changes focused and follow the [GNOME Shell extension review guidelines](https://gjs.guide/extensions/review-guidelines/review-guidelines.html).
