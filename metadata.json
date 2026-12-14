@@ -1,0 +1,10 @@
+{
+    "uuid": "volume-step@danielvedovato.it",
+    "name": "Volume Step",
+    "description": "Configure the native GNOME volume increment from 1% to 20%.",
+    "shell-version": [
+        "46"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.volume-step",
+    "version-name": "1.0.0"
+}

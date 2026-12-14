@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.volume-step" path="/org/gnome/shell/extensions/volume-step/">
+    <key name="volume-step" type="i">
+      <range min="1" max="20"/>
+      <default>6</default>
+      <summary>Volume increment</summary>
+      <description>The percentage applied per native volume change.</description>
+    </key>
+  </schema>
+</schemalist>
