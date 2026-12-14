@@ -1,6 +1,16 @@
-# Volume Step
+<p align="center">
+  <img src="assets/icon.png" alt="Volume Step icon" width="192">
+</p>
 
-A minimal GNOME Shell extension for configuring the native volume increment from 1% to 20%.
+<h1 align="center">Volume Step</h1>
+
+<p align="center">Configure the native GNOME volume increment from 1% to 20%.</p>
+
+<p align="center">
+  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-blue">
+  <img alt="GNOME Shell 46" src="https://img.shields.io/badge/GNOME%20Shell-46-blue">
+  <a href="LICENSE"><img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
+</p>
 
 ## Compatibility
 
