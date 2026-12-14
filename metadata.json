@@ -6,5 +6,6 @@
         "46"
     ],
     "settings-schema": "org.gnome.shell.extensions.volume-step",
-    "version-name": "1.0.0"
+    "version-name": "1.0.0",
+    "url": "https://github.com/DanielVd/volume-step"
 }
