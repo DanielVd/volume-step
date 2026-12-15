@@ -7,8 +7,8 @@
 <p align="center">Configure the native GNOME volume increment from 1% to 20%.</p>
 
 <p align="center">
-  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-blue">
-  <img alt="GNOME Shell 46" src="https://img.shields.io/badge/GNOME%20Shell-46-blue">
+  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-blue">
+  <img alt="GNOME Shell 46 and 50" src="https://img.shields.io/badge/GNOME%20Shell-46%20%7C%2050-blue">
   <a href="LICENSE"><img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ## Compatibility
 
-- GNOME Shell 46 (Ubuntu 24.04).
+- GNOME Shell 46 (Ubuntu 24.04) and 50 (Ubuntu 26.04).
 - No additional runtime dependencies.
 
 ## Installation
@@ -56,7 +56,7 @@ gnome-extensions uninstall volume-step@danielvedovato.it
 
 ## Testing
 
-Run the test suite on GNOME 46 with GJS, GTK4, libadwaita, Xvfb, D-Bus and the native media-keys GSettings schema available:
+Run the test suite on GNOME 46 or 50 with GJS, GTK4, libadwaita, Xvfb, D-Bus and the native media-keys GSettings schema available:
 
 ```sh
 ./tests/run.sh
