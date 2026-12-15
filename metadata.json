@@ -4,9 +4,12 @@
     "description": "Configure the native GNOME volume increment from 1% to 20%.",
     "shell-version": [
         "46",
+        "47",
+        "48",
+        "49",
         "50"
     ],
     "settings-schema": "org.gnome.shell.extensions.volume-step",
-    "version-name": "1.0.1",
+    "version-name": "1.0.2",
     "url": "https://github.com/DanielVd/volume-step"
 }
